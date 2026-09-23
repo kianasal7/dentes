@@ -1,0 +1,9 @@
+"use client";
+import { FormEvent, useState } from "react";
+
+const types=["Clinical space","Staffing need","Professional availability","Referral / collaboration"];
+export default function PostPage(){
+ const [type,setType]=useState("Clinical space"); const [done,setDone]=useState(false);
+ function submit(e:FormEvent){e.preventDefault();setDone(true)}
+ return <main className="formShell"><header className="simpleHeader"><a className="brand" href="/dashboard">DENTÉS</a><a href="/dashboard">Close ×</a></header><section className="postContent"><div className="postIntro"><p className="eyebrow">POST TO THE NETWORK</p><h1>What do you want<br/>DENTÉS to know?</h1><p>Create a clear, professional post for the people already looking for what you have—or what you need.</p></div>{done?<div className="successCard"><p className="eyebrow">READY</p><h2>Your post is drafted.</h2><p>For V1 testing, this preview does not publish publicly. Database publishing comes next.</p><a className="darkButton" href="/dashboard">Back to network</a></div>:<form className="postForm" onSubmit={submit}><label>Post type<select value={type} onChange={e=>setType(e.target.value)}>{types.map(t=><option key={t}>{t}</option>)}</select></label><label>Title<input required placeholder={type==="Clinical space"?"e.g. Equipped operatory available in Midtown":"Give your post a clear title"}/></label><div className="formTwo"><label>Location<input required placeholder="Neighborhood or city"/></label><label>Availability<input placeholder="e.g. Mon, Wed, Fri"/></label></div><label>Details<textarea required rows={6} placeholder="Describe the space, opportunity, availability, equipment, requirements, or anything else members should know."/></label><label>Contact preference<select><option>Message me through DENTÉS</option><option>Email</option><option>Phone</option></select></label><button className="darkButton formSubmit">Preview post →</button></form>}</section></main>
+}
