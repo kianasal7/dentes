@@ -18,16 +18,8 @@ export default function OnboardingPage() {
         <p className="eyebrow">WELCOME TO DENTÉS</p>
         <h1>How will you use<br />the network?</h1>
         <p className="onboardingIntro">Choose your primary profile. You’ll still be able to explore the full DENTÉS network.</p>
-        <div className="roleGrid">
-          {roles.map((role) => (
-            <button key={role.id} onClick={() => setSelected(role.id)} className={`roleCard ${selected === role.id ? "selected" : ""}`}>
-              <span className="roleDot" />
-              <h2>{role.title}</h2>
-              <p>{role.text}</p>
-            </button>
-          ))}
-        </div>
-        <button className="darkButton continueButton" disabled={!selected}>Continue →</button>
+        <div className="roleGrid">{roles.map((role)=><button key={role.id} onClick={()=>setSelected(role.id)} className={`roleCard ${selected===role.id?"selected":""}`}><span className="roleDot"/><h2>{role.title}</h2><p>{role.text}</p></button>)}</div>
+        <button className="darkButton continueButton" disabled={!selected} onClick={()=>window.location.href="/dashboard"}>Continue →</button>
       </section>
     </main>
   );
