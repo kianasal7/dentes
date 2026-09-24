@@ -1,5 +1,5 @@
 const categories = [
-  { number: "01", eyebrow: "PEOPLE", title: "Find your dental network.", text: "Discover dentists, specialists, hygienists, assistants, and other professionals across the DENTÉS community.", href: "/dashboard#people", action: "Explore people" },
+  { number: "01", eyebrow: "PEOPLE", title: "Find your dental network.", text: "Discover dentists, specialists, hygienists, assistants, and other professionals across the DENTÉS community.", href: "/people", action: "Explore people" },
   { number: "02", eyebrow: "CLINICAL SPACE", title: "Find a place to practice.", text: "Browse operatories and clinical space available by day, location, and practice type across New York and the Tri-State area.", href: "/dashboard#spaces", action: "Browse spaces" },
   { number: "03", eyebrow: "OPPORTUNITIES", title: "Find what’s next.", text: "Discover staffing needs, collaborations, practice opportunities, and posts from people across the network.", href: "/dashboard#needs", action: "View opportunities" },
 ];
