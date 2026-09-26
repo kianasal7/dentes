@@ -31,7 +31,7 @@ export default function PeoplePage() {
   return (
     <main>
       <header className="dashNav">
-        <a className="brand" href="/">DENTÉS</a>
+        <a className="brand" href="/"><img src="/dentes-logo-transparent.png" alt="DENTÉS" className="brandLogo" /></a>
         <nav>
           <a className="activeNav" href="/explore">Explore</a>
           <a href="/dashboard">Network</a>

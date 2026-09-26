@@ -1,52 +1,73 @@
-const categories = [
-  { number: "01", eyebrow: "PEOPLE", title: "Find your dental network.", text: "Discover dentists, specialists, hygienists, assistants, and other professionals across the DENTÉS community.", href: "/people", action: "Explore people" },
-  { number: "02", eyebrow: "CLINICAL SPACE", title: "Find a place to practice.", text: "Browse operatories and clinical space available by day, location, and practice type across New York and the Tri-State area.", href: "/dashboard#spaces", action: "Browse spaces" },
-  { number: "03", eyebrow: "OPPORTUNITIES", title: "Find what’s next.", text: "Discover staffing needs, collaborations, practice opportunities, and posts from people across the network.", href: "/dashboard#needs", action: "View opportunities" },
-];
-
 export default function ExplorePage() {
   return (
     <main>
-      <header className="dashNav">
-        <a className="brand" href="/">DENTÉS</a>
-        <nav>
-          <a className="activeNav" href="/explore">Explore</a>
-          <a href="/dashboard">Network</a>
+      <nav className="nav">
+        <a className="brandLink" href="/">
+          <img
+            src="/dentes-logo-transparent.png"
+            alt="DENTÉS"
+            className="brandLogo"
+          />
+        </a>
+
+        <div className="navlinks">
+          <a href="/explore">Explore</a>
+          <a href="/people">Network</a>
           <a href="/events">Events</a>
-          <a href="/post">Post</a>
-          <a className="profileCircle" href="/profile">K</a>
-        </nav>
-      </header>
+          <a href="/auth">Sign in</a>
+          <a className="darkButton" href="/auth">Join DENTÉS</a>
+        </div>
+      </nav>
 
       <section className="exploreHero">
         <p className="eyebrow">EXPLORE DENTÉS</p>
         <h1>Everything dentistry,<br />in one place.</h1>
-        <p>Find the people, places, and opportunities that move your career and practice forward.</p>
+        <p className="exploreIntro">
+          Discover the people, spaces, opportunities, and events
+          shaping the dental community.
+        </p>
       </section>
 
-      <section className="exploreCategories">
-        {categories.map((category) => (
-          <a className="exploreCategory" href={category.href} key={category.number}>
-            <span className="exploreNumber">{category.number}</span>
-            <div>
-              <p className="eyebrow">{category.eyebrow}</p>
-              <h2>{category.title}</h2>
-              <p className="exploreText">{category.text}</p>
-            </div>
-            <span className="exploreAction">{category.action} →</span>
-          </a>
-        ))}
-      </section>
+      <section className="exploreGrid">
+        <a href="/people" className="exploreCard">
+          <span>01</span>
+          <div>
+            <p className="eyebrow">NETWORK</p>
+            <h2>People</h2>
+            <p>Dentists, specialists, hygienists, assistants, and collaborators.</p>
+          </div>
+          <b>→</b>
+        </a>
 
-      <section className="exploreEvents">
-        <div>
-          <p className="eyebrow">DENTÉS IRL</p>
-          <h2>The network doesn’t end online.</h2>
-        </div>
-        <div>
-          <p>Dinners, social gatherings, and professional events designed to bring the dental community together in real life.</p>
-          <a className="lightButton" href="/events">Explore events →</a>
-        </div>
+        <a href="/space" className="exploreCard">
+          <span>02</span>
+          <div>
+            <p className="eyebrow">CLINICAL</p>
+            <h2>Space</h2>
+            <p>Discover operatories and clinical space available across the network.</p>
+          </div>
+          <b>→</b>
+        </a>
+
+        <a href="/opportunities" className="exploreCard">
+          <span>03</span>
+          <div>
+            <p className="eyebrow">WORK</p>
+            <h2>Opportunities</h2>
+            <p>Jobs, coverage, associateships, partnerships, and collaborations.</p>
+          </div>
+          <b>→</b>
+        </a>
+
+        <a href="/events" className="exploreCard">
+          <span>04</span>
+          <div>
+            <p className="eyebrow">COMMUNITY</p>
+            <h2>Events</h2>
+            <p>DENTÉS gatherings, dinners, education, and professional events.</p>
+          </div>
+          <b>→</b>
+        </a>
       </section>
     </main>
   );
