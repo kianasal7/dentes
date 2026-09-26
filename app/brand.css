@@ -1,0 +1,16 @@
+:root{--dentes-eggshell:#F1F1F1;--dentes-soil:#443F3C;--dentes-black:#000000;--dentes-line:rgba(68,63,60,.28);--dentes-serif:var(--font-lora),Lora,Georgia,serif;--dentes-sans:Arial,Helvetica,sans-serif}
+body{background:var(--dentes-eggshell);color:var(--dentes-soil);font-family:var(--dentes-sans)}
+.brand,.authBrand{font-family:var(--dentes-serif);color:var(--dentes-black);font-weight:600;letter-spacing:.12em}
+.hero,.authShell{background:var(--dentes-eggshell)}
+.dashHero,.profileHero,.eventPartner,.exploreHero,.profileCTA,.peopleSection{background:#e7e5e3}
+.statement,.needBanner,.eventsHero,.exploreEvents,.peopleHero{background:var(--dentes-soil);color:var(--dentes-eggshell)}
+.darkButton,.searchBar button,.peopleFilters button.selectedFilter,.roleCard.selected,.avatar,.profileAvatar,.memberAvatar{background:var(--dentes-soil);color:var(--dentes-eggshell);border-color:var(--dentes-soil)}
+.outlineButton{border-color:var(--dentes-soil);color:var(--dentes-soil)}
+.lightButton{border-color:var(--dentes-eggshell);color:var(--dentes-eggshell)}
+.nav,.simpleHeader,.dashNav{background:var(--dentes-eggshell);border-color:var(--dentes-line)}
+.hero h1,.authCard h1,.onboardingContent h1,.postIntro h1,.sectionHeading h2,.dashSectionHead h2,.card h3,.statement h2,.roleCard h2,.dashHero h1,.listingBody h3,.personName h3,.needBanner h2,.successCard h2,.profileAvatar,.profileHero h1,.profileSubtitle,.profileGrid h2,.profileCTA h2,.profileGrid article>p:last-of-type,.stat strong,.eventsHero h1,.eventsHeading h2,.eventDate strong,.eventMain h3,.eventDetails,.eventPartner h2,.eventPartner>p,.exploreHero h1,.exploreCategory h2,.exploreEvents h2,.peopleHero h1,.peopleSearch span,.memberAvatar,.memberBody h2,.memberMeta p,.emptyDirectory h2,.subhead,.authIntro,.onboardingIntro{font-family:var(--dentes-serif)}
+.card p,.postIntro>p:last-child,.eventMain>p:last-child,.exploreText,.memberBio,.emptyDirectory p,.exploreHero>p:last-child,.directoryHead span{color:rgba(68,63,60,.78)}
+.grid,.card,.roleGrid,.roleCard,.searchBar,.listingCard,.personRow,.profileTags span,.profileGrid dl div,.stat,.successCard,.eventRow,.exploreCategory,.peopleTools,.peopleSearch,.peopleFilters button,.memberGrid,.memberCard,.memberTop>span,.memberMeta>div,.memberLink,.emptyDirectory{border-color:var(--dentes-line)}
+.eyebrow,.listingMeta,.memberRole,.memberMeta span{color:var(--dentes-soil)}
+.eventsHero .eyebrow,.peopleHero .eyebrow,.exploreEvents .eyebrow,.statement .eyebrow,.needBanner .eyebrow{color:var(--dentes-eggshell)}
+::selection{background:var(--dentes-soil);color:var(--dentes-eggshell)}
